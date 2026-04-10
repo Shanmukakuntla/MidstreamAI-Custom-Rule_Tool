@@ -1,0 +1,1 @@
+LR6D:\M-Projects\Threshold_Optimizer\Common\Common.csproj¢net8.0òCSharp12

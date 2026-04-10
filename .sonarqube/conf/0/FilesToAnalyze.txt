@@ -1,0 +1,16 @@
+﻿D:\M-Projects\Threshold_Optimizer\Domain\Constants\PolicyConstants.cs
+D:\M-Projects\Threshold_Optimizer\Domain\Constants\ScreenNameConstants.cs
+D:\M-Projects\Threshold_Optimizer\Domain\Constants\SecurityConstants.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\DecodedTokenClaims.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\OptimizerProcessingContextDtos.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\PermissionDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\RequestDtos.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\RoleDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\RoleScreenDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\ScreenAccessDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\ScreenDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\TokenClaimsDto.cs
+D:\M-Projects\Threshold_Optimizer\Domain\DTOs\TokenTestInfo.cs
+D:\M-Projects\Threshold_Optimizer\Domain\Entities\Permission.cs
+D:\M-Projects\Threshold_Optimizer\Domain\Entities\Role.cs
+D:\M-Projects\Threshold_Optimizer\Domain\Entities\Screen.cs

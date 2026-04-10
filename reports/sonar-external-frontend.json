@@ -1,0 +1,5145 @@
+{
+  "rules": [
+    {
+      "id": "MFE1001",
+      "name": "Organize by feature/domain",
+      "engineId": "midstream-custom-frontend",
+      "description": "Organize code by feature or domain rather than by file type.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1004",
+      "name": "Separate hooks, utils, API, and state modules",
+      "engineId": "midstream-custom-frontend",
+      "description": "Keep hooks, utilities, API clients, and global state in clearly separated modules.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1005",
+      "name": "Separate pages/routes, shared UI, features, and utilities",
+      "engineId": "midstream-custom-frontend",
+      "description": "Keep page-level routing code, shared UI, feature modules, and utility code clearly separated.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1008",
+      "name": "Component must have a single responsibility",
+      "engineId": "midstream-custom-frontend",
+      "description": "Each component should focus on one concern and avoid mixing unrelated responsibilities.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1009",
+      "name": "Large component should be decomposed",
+      "engineId": "midstream-custom-frontend",
+      "description": "Split large components into smaller logical parts when responsibilities or size grow.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1010",
+      "name": "Presentational components must not contain business logic",
+      "engineId": "midstream-custom-frontend",
+      "description": "Reusable UI components should not own domain logic, orchestration, or backend interaction logic.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1013",
+      "name": "Explicitly type props, state, and context",
+      "engineId": "midstream-custom-frontend",
+      "description": "Component props, state, context values, and shared structures must be explicitly typed in TypeScript. Use React.FC\u003CProps\u003E, useState\u003CT\u003E(), and createContext\u003CT\u003E() with explicit generics.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1014",
+      "name": "Avoid explicit any",
+      "engineId": "midstream-custom-frontend",
+      "description": "Prefer precise types, generics, unknown, or unions instead of any.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1019",
+      "name": "Avoid unsafe type assertions that bypass type safety",
+      "engineId": "midstream-custom-frontend",
+      "description": "Do not use assertions to silence the compiler when a safer type model is possible.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1022",
+      "name": "Keep state as local as possible",
+      "engineId": "midstream-custom-frontend",
+      "description": "Use local state by default and only lift or globalize state when multiple consumers require it.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1025",
+      "name": "Use local state by default",
+      "engineId": "midstream-custom-frontend",
+      "description": "Start with local component state unless shared access or lifecycle requirements justify broader scope.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MINOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ]
+    },
+    {
+      "id": "MFE1029",
+      "name": "Never mutate React state directly",
+      "engineId": "midstream-custom-frontend",
+      "description": "Always update state immutably using state setters or controlled immutable update patterns.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1030",
+      "name": "Centralize API configuration",
+      "engineId": "midstream-custom-frontend",
+      "description": "Define API clients and configuration in dedicated modules instead of duplicating request setup across the app.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1031",
+      "name": "Do not call APIs directly from presentational components",
+      "engineId": "midstream-custom-frontend",
+      "description": "Network calls should go through an API layer, data hook, or query abstraction rather than reusable UI components.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1032",
+      "name": "Route backend communication through dedicated API modules or hooks",
+      "engineId": "midstream-custom-frontend",
+      "description": "All backend communication should be centralized through API modules, query layers, or feature hooks.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1034",
+      "name": "API requests and responses must be typed",
+      "engineId": "midstream-custom-frontend",
+      "description": "Use TypeScript generics on .json\u003CT\u003E() and axios.get\u003CT\u003E() to ensure API responses are typed at the call site, not cast to any downstream.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1035",
+      "name": "Async UI must show loading, error, and empty states",
+      "engineId": "midstream-custom-frontend",
+      "description": "Components that fetch async data must render loading, error, and empty state feedback \u2014 never silently show nothing or stale UI.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1037",
+      "name": "Async effect or listener must handle errors",
+      "engineId": "midstream-custom-frontend",
+      "description": "Wrap async useEffect work, listeners, and handlers in try/catch or attach .catch(...).",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1038",
+      "name": "Async work must support cancellation or cleanup",
+      "engineId": "midstream-custom-frontend",
+      "description": "useEffect bodies that perform fetch/axios calls should use AbortController and return a cleanup function to prevent memory leaks and race conditions on unmount.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1040",
+      "name": "Do not leave rejected promises unhandled",
+      "engineId": "midstream-custom-frontend",
+      "description": "Every promise chain must resolve, reject, or be explicitly handled.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1041",
+      "name": "Do not swallow exceptions with bare or broad catch",
+      "engineId": "midstream-custom-frontend",
+      "description": "Bare catch blocks or broad catch handlers without useful handling hide failures and complicate debugging.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1042",
+      "name": "Errors must be logged and surfaced appropriately",
+      "engineId": "midstream-custom-frontend",
+      "description": "catch blocks must log the error (console.error, Sentry, logger) and/or surface user feedback (toast, setError) \u2014 silent empty catches hide failures.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1043",
+      "name": "Use error boundaries for critical UI areas",
+      "engineId": "midstream-custom-frontend",
+      "description": "Page/route components that fetch async data should be wrapped in an ErrorBoundary to prevent full-tree crashes from unhandled render errors.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1046",
+      "name": "Avoid raw console output in shipped code",
+      "engineId": "midstream-custom-frontend",
+      "description": "Do not leave debug-oriented console statements in production frontend code.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1058",
+      "name": "Follow the Rules of Hooks",
+      "engineId": "midstream-custom-frontend",
+      "description": "Hooks must be called unconditionally and only from valid React function or custom hook contexts.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1059",
+      "name": "Extract reusable stateful logic into custom hooks",
+      "engineId": "midstream-custom-frontend",
+      "description": "Components with \u2265 3 useState and \u2265 2 useEffect calls likely contain reusable stateful logic \u2014 extract into a custom hook (useXxx) for clarity and reuse.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MINOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ]
+    },
+    {
+      "id": "MFE1061",
+      "name": "Subscriptions, timers, and listeners must be cleaned up",
+      "engineId": "midstream-custom-frontend",
+      "description": "Side effects must clean up on unmount or dependency change.",
+      "cleanCodeAttribute": "LOGICAL",
+      "type": "BUG",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1062",
+      "name": "Do not hardcode secrets, tokens, or credentials in frontend source",
+      "engineId": "midstream-custom-frontend",
+      "description": "Secrets must never be embedded in client-side code.",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "type": "VULNERABILITY",
+      "severity": "BLOCKER",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ]
+    },
+    {
+      "id": "MFE1063",
+      "name": "Use environment/build configuration for API URLs and runtime config",
+      "engineId": "midstream-custom-frontend",
+      "description": "Configuration such as API base URLs should come from environment or build config, not inline literals.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1065",
+      "name": "Sanitize external or user-generated HTML before rendering",
+      "engineId": "midstream-custom-frontend",
+      "description": "Treat all HTML content as untrusted and sanitize it before rendering.",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "type": "VULNERABILITY",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1066",
+      "name": "Avoid dangerouslySetInnerHTML unless sanitization is guaranteed",
+      "engineId": "midstream-custom-frontend",
+      "description": "Raw HTML injection creates XSS risk unless sanitization is enforced and trusted.",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "type": "VULNERABILITY",
+      "severity": "CRITICAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "id": "MFE1067",
+      "name": "Treat all external input as untrusted",
+      "engineId": "midstream-custom-frontend",
+      "description": "URL query parameters, hash, location state, postMessage data, and document.referrer are external inputs \u2014 validate/parse before use to prevent injection.",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "type": "VULNERABILITY",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1075",
+      "name": "Avoid copy-paste implementations across features",
+      "engineId": "midstream-custom-frontend",
+      "description": "Duplicated implementations often indicate missing abstractions or poor ownership boundaries.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1077",
+      "name": "Do not over-abstract prematurely",
+      "engineId": "midstream-custom-frontend",
+      "description": "Avoid generic abstractions before there is proven repeated need.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MINOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ]
+    },
+    {
+      "id": "MFE1078",
+      "name": "Write unit tests for components, hooks, and utilities",
+      "engineId": "midstream-custom-frontend",
+      "description": "Exported components, hooks, and utilities should have a corresponding .test.ts(x) or .spec.ts(x) file.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1079",
+      "name": "Write integration tests for feature flows",
+      "engineId": "midstream-custom-frontend",
+      "description": "Test multi-component behavior and realistic data flow across feature boundaries.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1080",
+      "name": "Cover critical user journeys with E2E tests",
+      "engineId": "midstream-custom-frontend",
+      "description": "Use Playwright, Cypress, or equivalent for important end-to-end user flows.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "MFE1081",
+      "name": "Prefer behavior-driven tests over implementation-detail tests",
+      "engineId": "midstream-custom-frontend",
+      "description": "Tests should validate user-observable behavior (rendered output, interactions, emitted events) \u2014 not internal state, private methods, or component internals.",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "eslint:@typescript-eslint/no-explicit-any",
+      "name": "ESLint: @typescript-eslint/no-explicit-any",
+      "engineId": "eslint",
+      "description": "ESLint error \u2014 @typescript-eslint/no-explicit-any (baseline JS/TS standards: eslint:recommended / typescript-eslint recommended).",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "eslint:@typescript-eslint/no-unused-vars",
+      "name": "ESLint: @typescript-eslint/no-unused-vars",
+      "engineId": "eslint",
+      "description": "ESLint error \u2014 @typescript-eslint/no-unused-vars (baseline JS/TS standards: eslint:recommended / typescript-eslint recommended).",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "eslint:prefer-const",
+      "name": "ESLint: prefer-const",
+      "engineId": "eslint",
+      "description": "ESLint error \u2014 prefer-const (baseline JS/TS standards: eslint:recommended / typescript-eslint recommended).",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "eslint:@typescript-eslint/no-empty-object-type",
+      "name": "ESLint: @typescript-eslint/no-empty-object-type",
+      "engineId": "eslint",
+      "description": "ESLint error \u2014 @typescript-eslint/no-empty-object-type (baseline JS/TS standards: eslint:recommended / typescript-eslint recommended).",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    {
+      "id": "eslint:@typescript-eslint/triple-slash-reference",
+      "name": "ESLint: @typescript-eslint/triple-slash-reference",
+      "engineId": "eslint",
+      "description": "ESLint error \u2014 @typescript-eslint/triple-slash-reference (baseline JS/TS standards: eslint:recommended / typescript-eslint recommended).",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "type": "CODE_SMELL",
+      "severity": "MAJOR",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/core/apiClient.ts",
+        "textRange": {
+          "startLine": 17,
+          "endLine": 17,
+          "startColumn": 48,
+          "endColumn": 63
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/core/apiClient.ts",
+        "textRange": {
+          "startLine": 55,
+          "endLine": 55,
+          "startColumn": 51,
+          "endColumn": 66
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "URLSearchParams.get() returns untrusted user-supplied data \u2014 validate the value (null-check, allow-list, parse) before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/core/apiClient.ts",
+        "textRange": {
+          "startLine": 55,
+          "endLine": 55,
+          "startColumn": 20,
+          "endColumn": 72
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027constants.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/core/constants.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1042",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "catch block does not log the error or surface user feedback \u2014 add console.error/logger/Sentry, or show a toast/setError so failures are visible.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/file/validationService.ts",
+        "textRange": {
+          "startLine": 118,
+          "endLine": 118,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1042",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "catch block does not log the error or surface user feedback \u2014 add console.error/logger/Sentry, or show a toast/setError so failures are visible.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/file/validationService.ts",
+        "textRange": {
+          "startLine": 133,
+          "endLine": 133,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 944 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1013",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "React.FC used without a type parameter \u2014 specify props type explicitly: React.FC\u003CMyProps\u003E.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 75,
+          "endLine": 75,
+          "startColumn": 11,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 856,
+          "endLine": 856,
+          "startColumn": 77,
+          "endColumn": 88
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 861,
+          "endLine": 861,
+          "startColumn": 18,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 216,
+          "endLine": 216,
+          "startColumn": 38,
+          "endColumn": 56
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 217,
+          "endLine": 217,
+          "startColumn": 20,
+          "endColumn": 39
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1059",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component \u0027App\u0027 has 7 useState and 5 useEffect calls \u2014 extract the stateful logic into a custom hook (useAppState or similar) to improve readability and enable reuse.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 75,
+          "endLine": 75,
+          "startColumn": 6,
+          "endColumn": 9
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 59,
+          "endLine": 59,
+          "startColumn": 53,
+          "endColumn": 68
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 790,
+          "endLine": 790,
+          "startColumn": 57,
+          "endColumn": 72
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "URLSearchParams.get() returns untrusted user-supplied data \u2014 validate the value (null-check, allow-list, parse) before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/App.tsx",
+        "textRange": {
+          "startLine": 790,
+          "endLine": 790,
+          "startColumn": 26,
+          "endColumn": 78
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 1467 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 448,
+          "endLine": 448,
+          "startColumn": 8,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 985,
+          "endLine": 985,
+          "startColumn": 34,
+          "endColumn": 49
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 274,
+          "endLine": 274,
+          "startColumn": 72,
+          "endColumn": 89
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 276,
+          "endLine": 276,
+          "startColumn": 34,
+          "endColumn": 51
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 2541 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 781,
+          "endLine": 781,
+          "startColumn": 33,
+          "endColumn": 61
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1114,
+          "endLine": 1114,
+          "startColumn": 21,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1777,
+          "endLine": 1777,
+          "startColumn": 54,
+          "endColumn": 65
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 2197,
+          "endLine": 2197,
+          "startColumn": 52,
+          "endColumn": 66
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 2230,
+          "endLine": 2230,
+          "startColumn": 82,
+          "endColumn": 93
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 2257,
+          "endLine": 2257,
+          "startColumn": 82,
+          "endColumn": 91
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1044,
+          "endLine": 1044,
+          "startColumn": 14,
+          "endColumn": 35
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1045,
+          "endLine": 1045,
+          "startColumn": 14,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1759,
+          "endLine": 1759,
+          "startColumn": 6,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1731,
+          "endLine": 1731,
+          "startColumn": 39,
+          "endColumn": 54
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "URLSearchParams.get() returns untrusted user-supplied data \u2014 validate the value (null-check, allow-list, parse) before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1731,
+          "endLine": 1731,
+          "startColumn": 8,
+          "endColumn": 60
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1796,
+          "endLine": 1796,
+          "startColumn": 49,
+          "endColumn": 66
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1798,
+          "endLine": 1798,
+          "startColumn": 72,
+          "endColumn": 89
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1799,
+          "endLine": 1799,
+          "startColumn": 38,
+          "endColumn": 55
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027ChartDataTableDialog.cache.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartDataTableDialog.cache.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 392 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartDataTableDialog.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartDataTableDialog.tsx",
+        "textRange": {
+          "startLine": 94,
+          "endLine": 94,
+          "startColumn": 4,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027ChartDataTableDialog.utils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartDataTableDialog.utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 788 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 568,
+          "endLine": 568,
+          "startColumn": 72,
+          "endColumn": 83
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 618,
+          "endLine": 618,
+          "startColumn": 22,
+          "endColumn": 31
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 649,
+          "endLine": 649,
+          "startColumn": 16,
+          "endColumn": 35
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1058",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Hook called inside loop/map - hooks must be called unconditionally at the top level.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 196,
+          "endLine": 215,
+          "startColumn": 46,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 204 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartLegend.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 22
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 260 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartModals.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027constants.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/constants.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 795 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/CustomRangeSlider.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/CustomRangeSlider.tsx",
+        "textRange": {
+          "startLine": 97,
+          "endLine": 97,
+          "startColumn": 35,
+          "endColumn": 49
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/CustomRangeSlider.tsx",
+        "textRange": {
+          "startLine": 42,
+          "endLine": 42,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/CustomRangeSlider.tsx",
+        "textRange": {
+          "startLine": 46,
+          "endLine": 46,
+          "startColumn": 2,
+          "endColumn": 14
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/CustomRangeSlider.tsx",
+        "textRange": {
+          "startLine": 265,
+          "endLine": 265,
+          "startColumn": 4,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/PaneSplitter.tsx",
+        "textRange": {
+          "startLine": 113,
+          "endLine": 113,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1058",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Hook called inside loop/map - hooks must be called unconditionally at the top level.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/PaneSplitter.tsx",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 33,
+          "startColumn": 19,
+          "endColumn": 37
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 308 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ContextMenu/ContextMenu.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 1315 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/CustomizationDialog/CustomizationDialog.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 4,
+          "startColumn": 0,
+          "endColumn": 5
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 295 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/DateRangeModal/DateRangeModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 419 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/FormatSeriesModal/FormatSeriesModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 8
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useChartContextMenu.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 2
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1058",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Hook called inside loop/map - hooks must be called unconditionally at the top level.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartInitialization.ts",
+        "textRange": {
+          "startLine": 278,
+          "endLine": 281,
+          "startColumn": 12,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useChartInitialization.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartInitialization.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 7
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useCustomizationSettings.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useCustomizationSettings.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useDateRangeHandlers.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useDateRangeHandlers.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 12
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useLayoutComposition.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useLayoutComposition.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useMultiPaneLayout.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useMultiPaneLayout.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRangeButtonHandler.ts",
+        "textRange": {
+          "startLine": 45,
+          "endLine": 45,
+          "startColumn": 6,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useRangeButtonHandler.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRangeButtonHandler.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 133,
+          "endLine": 133,
+          "startColumn": 6,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 134,
+          "endLine": 134,
+          "startColumn": 6,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 149,
+          "endLine": 149,
+          "startColumn": 4,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 150,
+          "endLine": 150,
+          "startColumn": 4,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 330,
+          "endLine": 330,
+          "startColumn": 19,
+          "endColumn": 37
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 303,
+          "endLine": 303,
+          "startColumn": 6,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useRealtimePolling.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRealtimePolling.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1061",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Subscriptions, timers, or listeners detected without cleanup - ensure proper cleanup in useEffect return.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRelayoutHandler.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useRelayoutHandler.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useRelayoutHandler.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useSeriesHandlers.ts",
+        "textRange": {
+          "startLine": 257,
+          "endLine": 257,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useSeriesHandlers.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useSeriesHandlers.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useTimeRangeSelector.ts",
+        "textRange": {
+          "startLine": 44,
+          "endLine": 44,
+          "startColumn": 6,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useTimeRangeSelector.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useTimeRangeSelector.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useYAxisGroups.ts",
+        "textRange": {
+          "startLine": 24,
+          "endLine": 24,
+          "startColumn": 28,
+          "endColumn": 40
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useYAxisGroups.ts",
+        "textRange": {
+          "startLine": 25,
+          "endLine": 25,
+          "startColumn": 29,
+          "endColumn": 41
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useYAxisGroups.ts",
+        "textRange": {
+          "startLine": 26,
+          "endLine": 26,
+          "startColumn": 27,
+          "endColumn": 39
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useYAxisGroups.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useYAxisGroups.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useZoomHandlers.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useZoomHandlers.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027LayoutManager.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/LayoutManager.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027LayoutUpdateManager.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/LayoutUpdateManager.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/MultiPaneManager.ts",
+        "textRange": {
+          "startLine": 110,
+          "endLine": 110,
+          "startColumn": 6,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027MultiPaneManager.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/MultiPaneManager.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027WindowLayoutManager.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/WindowLayoutManager.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027YAxisManager.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/YAxisManager.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 28
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 442 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ManageSeriesModal/ManageSeriesModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 8
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 620 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 117,
+          "endLine": 117,
+          "startColumn": 20,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 133,
+          "endLine": 133,
+          "startColumn": 20,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 188,
+          "endLine": 188,
+          "startColumn": 12,
+          "endColumn": 33
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 248,
+          "endLine": 248,
+          "startColumn": 12,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1061",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Subscriptions, timers, or listeners detected without cleanup - ensure proper cleanup in useEffect return.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 210,
+          "endLine": 210,
+          "startColumn": 37,
+          "endColumn": 54
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 211,
+          "endLine": 211,
+          "startColumn": 30,
+          "endColumn": 47
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 296 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SplitAxisModal/SplitAxisModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SplitAxisModal/SplitAxisModal.tsx",
+        "textRange": {
+          "startLine": 92,
+          "endLine": 92,
+          "startColumn": 31,
+          "endColumn": 43
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1013",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "React.FC used without a type parameter \u2014 specify props type explicitly: React.FC\u003CMyProps\u003E.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/TimeRangeSelector/TimeRangeSelector.tsx",
+        "textRange": {
+          "startLine": 7,
+          "endLine": 7,
+          "startColumn": 20,
+          "endColumn": 29
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartLayoutHelpers.ts",
+        "textRange": {
+          "startLine": 57,
+          "endLine": 57,
+          "startColumn": 69,
+          "endColumn": 86
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartLayoutHelpers.ts",
+        "textRange": {
+          "startLine": 66,
+          "endLine": 66,
+          "startColumn": 69,
+          "endColumn": 86
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027chartLayoutHelpers.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartLayoutHelpers.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027chartStyleMaps.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartStyleMaps.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 348,
+          "endLine": 348,
+          "startColumn": 6,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 156,
+          "endLine": 156,
+          "startColumn": 8,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 215,
+          "endLine": 215,
+          "startColumn": 16,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027chartUtils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 10
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027layoutUtils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/layoutUtils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 11
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/mergeZoomedDataUtils.ts",
+        "textRange": {
+          "startLine": 61,
+          "endLine": 61,
+          "startColumn": 76,
+          "endColumn": 85
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/mergeZoomedDataUtils.ts",
+        "textRange": {
+          "startLine": 99,
+          "endLine": 99,
+          "startColumn": 6,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/mergeZoomedDataUtils.ts",
+        "textRange": {
+          "startLine": 100,
+          "endLine": 100,
+          "startColumn": 6,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/mergeZoomedDataUtils.ts",
+        "textRange": {
+          "startLine": 223,
+          "endLine": 223,
+          "startColumn": 6,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027mergeZoomedDataUtils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/mergeZoomedDataUtils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 11
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/unitBasedYAxisUtils.ts",
+        "textRange": {
+          "startLine": 97,
+          "endLine": 97,
+          "startColumn": 4,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/unitBasedYAxisUtils.ts",
+        "textRange": {
+          "startLine": 151,
+          "endLine": 151,
+          "startColumn": 20,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/unitBasedYAxisUtils.ts",
+        "textRange": {
+          "startLine": 154,
+          "endLine": 154,
+          "startColumn": 6,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1042",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "catch block does not log the error or surface user feedback \u2014 add console.error/logger/Sentry, or show a toast/setError so failures are visible.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/datasource/useApplicationSource.ts",
+        "textRange": {
+          "startLine": 61,
+          "endLine": 61,
+          "startColumn": 8,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/datasource/useApplicationSource.ts",
+        "textRange": {
+          "startLine": 37,
+          "endLine": 37,
+          "startColumn": 58,
+          "endColumn": 73
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useApplicationSource.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/datasource/useApplicationSource.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027constants.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/embed/constants.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 10
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/embed/useEmbeddedMode.ts",
+        "textRange": {
+          "startLine": 42,
+          "endLine": 42,
+          "startColumn": 33,
+          "endColumn": 48
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useEmbeddedMode.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/embed/useEmbeddedMode.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 2447 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 435,
+          "endLine": 435,
+          "startColumn": 54,
+          "endColumn": 67
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 684,
+          "endLine": 684,
+          "startColumn": 6,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 702,
+          "endLine": 702,
+          "startColumn": 8,
+          "endColumn": 22
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 732,
+          "endLine": 732,
+          "startColumn": 6,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 782,
+          "endLine": 782,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 789,
+          "endLine": 789,
+          "startColumn": 8,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 795,
+          "endLine": 795,
+          "startColumn": 8,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 847,
+          "endLine": 847,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 858,
+          "endLine": 858,
+          "startColumn": 8,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 860,
+          "endLine": 860,
+          "startColumn": 8,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 866,
+          "endLine": 866,
+          "startColumn": 52,
+          "endColumn": 67
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1000,
+          "endLine": 1000,
+          "startColumn": 36,
+          "endColumn": 49
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1001,
+          "endLine": 1001,
+          "startColumn": 36,
+          "endColumn": 49
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1030,
+          "endLine": 1030,
+          "startColumn": 24,
+          "endColumn": 37
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1083,
+          "endLine": 1083,
+          "startColumn": 10,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1192,
+          "endLine": 1192,
+          "startColumn": 8,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1301,
+          "endLine": 1301,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1042",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "catch block does not log the error or surface user feedback \u2014 add console.error/logger/Sentry, or show a toast/setError so failures are visible.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 1590,
+          "endLine": 1590,
+          "startColumn": 6,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 374 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/ColumnSelectionModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 317 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/ColumnVisibilityPopover.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 5,
+          "startColumn": 0,
+          "endColumn": 2
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 250 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 5,
+          "startColumn": 0,
+          "endColumn": 7
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 110,
+          "endLine": 110,
+          "startColumn": 6,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 112,
+          "endLine": 112,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 119,
+          "endLine": 119,
+          "startColumn": 6,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 124,
+          "endLine": 124,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TablePagination.tsx",
+        "textRange": {
+          "startLine": 126,
+          "endLine": 126,
+          "startColumn": 6,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/hooks/useColumnResize.ts",
+        "textRange": {
+          "startLine": 30,
+          "endLine": 30,
+          "startColumn": 71,
+          "endColumn": 87
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useColumnResize.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/hooks/useColumnResize.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/hooks/useTableState.ts",
+        "textRange": {
+          "startLine": 297,
+          "endLine": 297,
+          "startColumn": 41,
+          "endColumn": 51
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useTableState.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/hooks/useTableState.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 5,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 619 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 39,
+          "endLine": 39,
+          "startColumn": 4,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 45,
+          "endLine": 45,
+          "startColumn": 4,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 239,
+          "endLine": 239,
+          "startColumn": 4,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 307,
+          "endLine": 307,
+          "startColumn": 8,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027Table.utils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 3
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 422,
+          "endLine": 422,
+          "startColumn": 7,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 463,
+          "endLine": 463,
+          "startColumn": 52,
+          "endColumn": 77
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 508,
+          "endLine": 508,
+          "startColumn": 98,
+          "endColumn": 128
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 537,
+          "endLine": 537,
+          "startColumn": 7,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 629,
+          "endLine": 629,
+          "startColumn": 68,
+          "endColumn": 93
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 429,
+          "endLine": 429,
+          "startColumn": 24,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useDropHandlers.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useDropHandlers.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 351,
+          "endLine": 351,
+          "startColumn": 55,
+          "endColumn": 66
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 142,
+          "endLine": 142,
+          "startColumn": 6,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 151,
+          "endLine": 151,
+          "startColumn": 4,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 159,
+          "endLine": 159,
+          "startColumn": 4,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 241,
+          "endLine": 241,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useLaaDefaultTabs.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useLaaDefaultTabs.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useTabState.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/hooks/useTabState.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027TabComponent.constants.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.constants.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027TabComponent.styles.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.styles.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 412 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1013",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "React.FC used without a type parameter \u2014 specify props type explicitly: React.FC\u003CMyProps\u003E.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.tsx",
+        "textRange": {
+          "startLine": 112,
+          "endLine": 112,
+          "startColumn": 15,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.tsx",
+        "textRange": {
+          "startLine": 250,
+          "endLine": 250,
+          "startColumn": 93,
+          "endColumn": 107
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.tsx",
+        "textRange": {
+          "startLine": 274,
+          "endLine": 274,
+          "startColumn": 71,
+          "endColumn": 89
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 344 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.types.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 335 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 162,
+          "endLine": 162,
+          "startColumn": 6,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 328,
+          "endLine": 328,
+          "startColumn": 8,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 30,
+          "endLine": 30,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 43,
+          "endLine": 43,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027TabComponent.utils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabComponent.utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 3,
+          "startColumn": 0,
+          "endColumn": 1
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 582 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/TabContent.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 2
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/useDebounce.ts",
+        "textRange": {
+          "startLine": 15,
+          "endLine": 15,
+          "startColumn": 14,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/useThroptTreeDragHandler.ts",
+        "textRange": {
+          "startLine": 72,
+          "endLine": 72,
+          "startColumn": 7,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/useThroptTreeDragHandler.ts",
+        "textRange": {
+          "startLine": 181,
+          "endLine": 181,
+          "startColumn": 42,
+          "endColumn": 58
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useThroptTreeDragHandler.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/useThroptTreeDragHandler.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 212 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/DataExplorerViewer.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/DataExplorerViewer.tsx",
+        "textRange": {
+          "startLine": 199,
+          "endLine": 199,
+          "startColumn": 93,
+          "endColumn": 103
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027DataExplorerViewer.tsx\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/DataExplorerViewer.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 276 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/MainContent/components/FileManager.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 525 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/ChangeFileModal.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 686 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/ContextMenuManager.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/ContextMenuManager.tsx",
+        "textRange": {
+          "startLine": 236,
+          "endLine": 236,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/ContextMenuManager.tsx",
+        "textRange": {
+          "startLine": 238,
+          "endLine": 238,
+          "startColumn": 23,
+          "endColumn": 40
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027ContextMenuManager.tsx\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/ContextMenuManager.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 685 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/TreeManager.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/TreeManager.tsx",
+        "textRange": {
+          "startLine": 368,
+          "endLine": 368,
+          "startColumn": 22,
+          "endColumn": 35
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/TreeManager.tsx",
+        "textRange": {
+          "startLine": 577,
+          "endLine": 577,
+          "startColumn": 6,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useResizeHandler.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/hooks/useResizeHandler.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027useSidebarState.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/hooks/useSidebarState.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1009",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Component file has 1553 lines - consider decomposing into smaller parts.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 50
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 546,
+          "endLine": 546,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 625,
+          "endLine": 625,
+          "startColumn": 10,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 665,
+          "endLine": 665,
+          "startColumn": 16,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 696,
+          "endLine": 696,
+          "startColumn": 12,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1070,
+          "endLine": 1070,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1074,
+          "endLine": 1074,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1093,
+          "endLine": 1093,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1095,
+          "endLine": 1095,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1102,
+          "endLine": 1102,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1121,
+          "endLine": 1121,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1124,
+          "endLine": 1124,
+          "startColumn": 8,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1137,
+          "endLine": 1137,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1141,
+          "endLine": 1141,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1160,
+          "endLine": 1160,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1162,
+          "endLine": 1162,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1169,
+          "endLine": 1169,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1262,
+          "endLine": 1262,
+          "startColumn": 4,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1266,
+          "endLine": 1266,
+          "startColumn": 6,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1046",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Remove debug console statements before shipping to production.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 1525,
+          "endLine": 1525,
+          "startColumn": 10,
+          "endColumn": 22
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 106,
+          "endLine": 106,
+          "startColumn": 72,
+          "endColumn": 89
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 108,
+          "endLine": 108,
+          "startColumn": 34,
+          "endColumn": 51
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 720,
+          "endLine": 720,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/Sidebar.tsx",
+        "textRange": {
+          "startLine": 722,
+          "endLine": 722,
+          "startColumn": 23,
+          "endColumn": 40
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027SidebarConstants.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/utils/SidebarConstants.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/test/setup.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 24,
+          "endColumn": 35
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/fileTypeUtils.ts",
+        "textRange": {
+          "startLine": 162,
+          "endLine": 162,
+          "startColumn": 8,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 72,
+          "endLine": 72,
+          "startColumn": 38,
+          "endColumn": 49
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 105,
+          "endLine": 105,
+          "startColumn": 57,
+          "endColumn": 73
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1019",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid unsafe type assertions - use proper type guards or fix the underlying type issue.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 237,
+          "endLine": 237,
+          "startColumn": 79,
+          "endColumn": 90
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1061",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Subscriptions, timers, or listeners detected without cleanup - ensure proper cleanup in useEffect return.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 4,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "location.search/hash is external input \u2014 parse with URLSearchParams and validate values before use.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 14,
+          "endLine": 14,
+          "startColumn": 51,
+          "endColumn": 66
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 84,
+          "endLine": 84,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 86,
+          "endLine": 86,
+          "startColumn": 31,
+          "endColumn": 48
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 151,
+          "endLine": 151,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 153,
+          "endLine": 153,
+          "startColumn": 36,
+          "endColumn": 53
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027iframeDragDrop.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/iframeDragDrop.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 4,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027laaColumnUtils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/laaColumnUtils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 48,
+          "endLine": 48,
+          "startColumn": 16,
+          "endColumn": 33
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 49,
+          "endLine": 49,
+          "startColumn": 19,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 56,
+          "endLine": 56,
+          "startColumn": 2,
+          "endColumn": 19
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 67,
+          "endLine": 67,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 78,
+          "endLine": 78,
+          "startColumn": 6,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 92,
+          "endLine": 92,
+          "startColumn": 2,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 100,
+          "endLine": 100,
+          "startColumn": 2,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 105,
+          "endLine": 105,
+          "startColumn": 2,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 129,
+          "endLine": 129,
+          "startColumn": 6,
+          "endColumn": 21
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 282,
+          "endLine": 282,
+          "startColumn": 6,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1029",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Direct array mutation detected - always update state immutably using state setters.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 332,
+          "endLine": 332,
+          "startColumn": 4,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027sensorService.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1014",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid using \u0027any\u0027 - use specific types, generics, or \u0027unknown\u0027 instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/traceUtils.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 48,
+          "endColumn": 53
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1014",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Avoid using \u0027any\u0027 - use specific types, generics, or \u0027unknown\u0027 instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/traceUtils.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 65,
+          "endColumn": 70
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1061",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "Subscriptions, timers, or listeners detected without cleanup - ensure proper cleanup in useEffect return.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 11
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/utils.ts",
+        "textRange": {
+          "startLine": 157,
+          "endLine": 157,
+          "startColumn": 8,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1067",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "document.referrer is external input \u2014 validate before using it in navigation, logging, or rendering.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/utils.ts",
+        "textRange": {
+          "startLine": 157,
+          "endLine": 157,
+          "startColumn": 42,
+          "endColumn": 59
+        }
+      }
+    },
+    {
+      "ruleId": "MFE1078",
+      "effortMinutes": 10,
+      "primaryLocation": {
+        "message": "No test file found for \u0027utils.ts\u0027 \u2014 add a .test.ts(x) or .spec.ts(x) alongside this file or in __tests__/.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/utils.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 2,
+          "startColumn": 0,
+          "endColumn": 11
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/usePlotlyButtonListener.ts",
+        "textRange": {
+          "startLine": 6,
+          "endLine": 6,
+          "startColumn": 28,
+          "endColumn": 31
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/Hooks/usePlotlyButtonListener.ts",
+        "textRange": {
+          "startLine": 20,
+          "endLine": 20,
+          "startColumn": 27,
+          "endColumn": 30
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/core/types.ts",
+        "textRange": {
+          "startLine": 107,
+          "endLine": 107,
+          "startColumn": 23,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/api/database/chartService.ts",
+        "textRange": {
+          "startLine": 19,
+          "endLine": 19,
+          "startColumn": 17,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/AddSeriesModal/AddSeriesModal.tsx",
+        "textRange": {
+          "startLine": 238,
+          "endLine": 238,
+          "startColumn": 43,
+          "endColumn": 46
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_open\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartComponent.tsx",
+        "textRange": {
+          "startLine": 1566,
+          "endLine": 1566,
+          "startColumn": 23,
+          "endColumn": 28
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_parentPlotlyRef\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 130,
+          "endLine": 130,
+          "startColumn": 13,
+          "endColumn": 29
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_parentChartContainerRef\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 131,
+          "endLine": 131,
+          "startColumn": 21,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/ChartComponent/ChartFullScreenView.tsx",
+        "textRange": {
+          "startLine": 158,
+          "endLine": 158,
+          "startColumn": 37,
+          "endColumn": 40
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/CustomizationDialog/CustomizationDialog.tsx",
+        "textRange": {
+          "startLine": 88,
+          "endLine": 88,
+          "startColumn": 17,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:prefer-const",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027originalName\u0027 is never reassigned. Use \u0027const\u0027 instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/SaveChartModal/SaveChartModal.tsx",
+        "textRange": {
+          "startLine": 154,
+          "endLine": 154,
+          "startColumn": 16,
+          "endColumn": 28
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 26,
+          "endLine": 26,
+          "startColumn": 3,
+          "endColumn": 6
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 49,
+          "endLine": 49,
+          "startColumn": 13,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 50,
+          "endLine": 50,
+          "startColumn": 22,
+          "endColumn": 25
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 51,
+          "endLine": 51,
+          "startColumn": 21,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 52,
+          "endLine": 52,
+          "startColumn": 23,
+          "endColumn": 26
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 53,
+          "endLine": 53,
+          "startColumn": 19,
+          "endColumn": 22
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartContextMenu.ts",
+        "textRange": {
+          "startLine": 56,
+          "endLine": 56,
+          "startColumn": 33,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartInitialization.ts",
+        "textRange": {
+          "startLine": 171,
+          "endLine": 171,
+          "startColumn": 29,
+          "endColumn": 32
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartInitialization.ts",
+        "textRange": {
+          "startLine": 178,
+          "endLine": 178,
+          "startColumn": 54,
+          "endColumn": 57
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_setCurrentZoomWindow\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useChartInitialization.ts",
+        "textRange": {
+          "startLine": 202,
+          "endLine": 202,
+          "startColumn": 24,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useSeriesHandlers.ts",
+        "textRange": {
+          "startLine": 158,
+          "endLine": 158,
+          "startColumn": 13,
+          "endColumn": 16
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/hooks/useTimeRangeSelector.ts",
+        "textRange": {
+          "startLine": 117,
+          "endLine": 117,
+          "startColumn": 11,
+          "endColumn": 14
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_traces\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/LayoutManager.ts",
+        "textRange": {
+          "startLine": 90,
+          "endLine": 90,
+          "startColumn": 15,
+          "endColumn": 22
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_layout\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/LayoutUpdateManager.ts",
+        "textRange": {
+          "startLine": 167,
+          "endLine": 167,
+          "startColumn": 10,
+          "endColumn": 17
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_chartId\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/layout/WindowLayoutManager.ts",
+        "textRange": {
+          "startLine": 232,
+          "endLine": 232,
+          "startColumn": 25,
+          "endColumn": 33
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_viewingStyle\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 313,
+          "endLine": 313,
+          "startColumn": 2,
+          "endColumn": 15
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_customizationSettings\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 314,
+          "endLine": 314,
+          "startColumn": 2,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_showMarkers\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 315,
+          "endLine": 315,
+          "startColumn": 2,
+          "endColumn": 14
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_viewingStyle\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 324,
+          "endLine": 324,
+          "startColumn": 2,
+          "endColumn": 15
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_customizationSettings\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 325,
+          "endLine": 325,
+          "startColumn": 2,
+          "endColumn": 24
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_showMarkers\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/chartUtils.ts",
+        "textRange": {
+          "startLine": 326,
+          "endLine": 326,
+          "startColumn": 2,
+          "endColumn": 14
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_baseLayout\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/layoutUtils.ts",
+        "textRange": {
+          "startLine": 12,
+          "endLine": 12,
+          "startColumn": 2,
+          "endColumn": 13
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_yAxisGroupsLayout\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/layoutUtils.ts",
+        "textRange": {
+          "startLine": 13,
+          "endLine": 13,
+          "startColumn": 2,
+          "endColumn": 20
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_multiPaneLayout\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/layoutUtils.ts",
+        "textRange": {
+          "startLine": 14,
+          "endLine": 14,
+          "startColumn": 2,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/chart/utils/layoutUtils.ts",
+        "textRange": {
+          "startLine": 31,
+          "endLine": 31,
+          "startColumn": 42,
+          "endColumn": 45
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:prefer-const",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027actualNode\u0027 is never reassigned. Use \u0027const\u0027 instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/formula/FormulaBuilder.tsx",
+        "textRange": {
+          "startLine": 635,
+          "endLine": 635,
+          "startColumn": 8,
+          "endColumn": 18
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027dataType\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/ColumnSelectionModal.tsx",
+        "textRange": {
+          "startLine": 141,
+          "endLine": 141,
+          "startColumn": 2,
+          "endColumn": 10
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_columnKey\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/FilterPopover.tsx",
+        "textRange": {
+          "startLine": 42,
+          "endLine": 42,
+          "startColumn": 13,
+          "endColumn": 23
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027dataType\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/Table.utils.ts",
+        "textRange": {
+          "startLine": 52,
+          "endLine": 52,
+          "startColumn": 2,
+          "endColumn": 10
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_resizingColumn\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TableHeaderCell.tsx",
+        "textRange": {
+          "startLine": 37,
+          "endLine": 37,
+          "startColumn": 18,
+          "endColumn": 33
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_onResizeStart\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/components/TableHeaderCell.tsx",
+        "textRange": {
+          "startLine": 44,
+          "endLine": 44,
+          "startColumn": 17,
+          "endColumn": 31
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027getAnchorForColumn\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/table/hooks/useTableState.ts",
+        "textRange": {
+          "startLine": 217,
+          "endLine": 217,
+          "startColumn": 63,
+          "endColumn": 81
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_canDrop\u0027 is assigned a value but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/features/tabs/DropArea.tsx",
+        "textRange": {
+          "startLine": 76,
+          "endLine": 76,
+          "startColumn": 28,
+          "endColumn": 36
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_isThroptDataSource\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/components/TreeManager.tsx",
+        "textRange": {
+          "startLine": 227,
+          "endLine": 227,
+          "startColumn": 72,
+          "endColumn": 91
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/types.ts",
+        "textRange": {
+          "startLine": 117,
+          "endLine": 117,
+          "startColumn": 11,
+          "endColumn": 14
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-empty-object-type",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "An empty interface declaration allows any non-nullish value, including literals like \u00600\u0060 and \u0060\u0022\u0022\u0060.\n- If that\u0027s what you want, disable this lint rule with an inline comment or configure the \u0027allowInterfaces\u0027 rule option.\n- If you want a type meaning \u0022any object\u0022, you probably want \u0060object\u0060 instead.\n- If you want a type meaning \u0022any value\u0022, you probably want \u0060unknown\u0060 instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/pages/layout/Sidebar/types.ts",
+        "textRange": {
+          "startLine": 382,
+          "endLine": 382,
+          "startColumn": 17,
+          "endColumn": 40
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-unused-vars",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "\u0027_fileName\u0027 is defined but never used.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/fileTypeUtils.ts",
+        "textRange": {
+          "startLine": 191,
+          "endLine": 191,
+          "startColumn": 42,
+          "endColumn": 51
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 163,
+          "endLine": 163,
+          "startColumn": 25,
+          "endColumn": 28
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 296,
+          "endLine": 296,
+          "startColumn": 140,
+          "endColumn": 143
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/sensorService.ts",
+        "textRange": {
+          "startLine": 321,
+          "endLine": 321,
+          "startColumn": 51,
+          "endColumn": 54
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/traceUtils.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 50,
+          "endColumn": 53
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/traceUtils.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 67,
+          "endColumn": 70
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/no-explicit-any",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Unexpected any. Specify a different type.",
+        "filePath": "C:/projectsMain/DataExp/frontend/src/utils/traceUtils.ts",
+        "textRange": {
+          "startLine": 29,
+          "endLine": 29,
+          "startColumn": 73,
+          "endColumn": 76
+        }
+      }
+    },
+    {
+      "ruleId": "eslint:@typescript-eslint/triple-slash-reference",
+      "effortMinutes": 5,
+      "primaryLocation": {
+        "message": "Do not use a triple slash reference for vitest/config, use \u0060import\u0060 style instead.",
+        "filePath": "C:/projectsMain/DataExp/frontend/vitest.config.ts",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startColumn": 0,
+          "endColumn": 39
+        }
+      }
+    }
+  ]
+}

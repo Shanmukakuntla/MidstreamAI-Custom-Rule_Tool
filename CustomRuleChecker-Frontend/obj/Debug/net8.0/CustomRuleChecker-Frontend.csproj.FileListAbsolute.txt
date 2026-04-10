@@ -1,0 +1,15 @@
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\bin\Debug\net8.0\CustomRuleChecker-Frontend.exe
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\bin\Debug\net8.0\CustomRuleChecker-Frontend.deps.json
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\bin\Debug\net8.0\CustomRuleChecker-Frontend.runtimeconfig.json
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\bin\Debug\net8.0\CustomRuleChecker-Frontend.dll
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\bin\Debug\net8.0\CustomRuleChecker-Frontend.pdb
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.AssemblyInfoInputs.cache
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.AssemblyInfo.cs
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.csproj.CoreCompileInputs.cache
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.sourcelink.json
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.dll
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\refint\CustomRuleChecker-Frontend.dll
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.pdb
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\CustomRuleChecker-Frontend.genruntimeconfig.cache
+C:\Users\BhaskarAnnamdasu\Downloads\Custom-CodeReview-for-C-and-React-Ts-Js\Custom-CodeReview-for-C-and-React-Ts-Js\CustomRuleChecker-Frontend\obj\Debug\net8.0\ref\CustomRuleChecker-Frontend.dll

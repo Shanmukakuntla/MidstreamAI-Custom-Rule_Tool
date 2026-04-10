@@ -1,0 +1,6 @@
+projectKey=Thr_Opt
+serverUrl=http://localhost:9000
+serverVersion=26.1.0.118079
+dashboardUrl=http://localhost:9000/dashboard?id=Thr_Opt
+ceTaskId=e3528acb-4c56-4af3-8a14-0b2784e79ea8
+ceTaskUrl=http://localhost:9000/api/ce/task?id=e3528acb-4c56-4af3-8a14-0b2784e79ea8

@@ -1,0 +1,1 @@
+OR9D:\M-Projects\Threshold_Optimizer\Service\Services.csproj¢net8.0òCSharp12

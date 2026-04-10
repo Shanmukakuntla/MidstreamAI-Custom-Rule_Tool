@@ -1,0 +1,6 @@
+<Project>
+  <!-- This project lives under tools/; do not require Sonar MSBuild targets from .sonarqube when building standalone. -->
+  <PropertyGroup>
+    <SonarQubeExclude>true</SonarQubeExclude>
+  </PropertyGroup>
+</Project>

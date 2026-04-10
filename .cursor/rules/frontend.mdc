@@ -1,0 +1,153 @@
+---
+description: React/TypeScript frontend structure, SOLID, API layer, state, performance, testing, i18n, and security standards
+globs: "**/*.{ts,tsx,js,jsx,mjs,cjs}"
+alwaysApply: false
+---
+
+# Frontend Rules
+
+src/
+│
+├── api/              # API clients, Axios configs, request hooks
+│   └── httpClient.ts
+│   └── userApi.ts
+│
+├── app/              # App-level providers, global state, context
+│   └── store.ts
+│   └── AppProviders.tsx
+│
+├── components/       # Reusable, presentational (dumb) components
+│   └── Button/
+│   └── DataTable/
+│   └── Sidebar/
+│
+├── features/         # Feature-oriented folders (Redux slices/hooks/components)
+│   └── user/
+│       └── UserList.tsx
+│       └── userSlice.ts
+│       └── useUserData.ts
+│
+├── hooks/            # Reusable custom hooks
+│   └── useDebounce.ts
+│   └── useFetch.ts
+│
+├── pages/            # Route-level pages, mostly layout/feature composition
+│   └── Home/
+│   └── Dashboard/
+│
+├── utils/            # Utility functions, types, constants
+│   └── formatDate.ts
+│   └── types.ts
+│
+├── assets/           # Images, fonts, icons, static files
+│
+├── styles/           # Global styles, theme, variables
+│
+├── App.tsx           # App root
+└── main.tsx          # Entry point
+
+
+## 1. Project Structure
+- Organize by feature/domain rather than file type (feature folders > flat folders)
+- Keep API config, hooks, utils, and global state in their own folders
+- Place only reusable and dumb components in the `/components` folder
+- Each feature folder can include its own slice, API logic, components, and hooks
+
+## 2. API Integration
+- Centralize API configuration (e.g., Axios/fetch client) to avoid duplication
+- All backend/API calls must go through a dedicated API layer (never call APIs directly in components)
+- Store API URLs and secrets in environment variables
+- Never store sensitive info (keys, tokens) in the frontend code
+
+## 3. SOLID Principles (Adapted for React)
+- **Single Responsibility Principle**: Each component does one thing. Is it focused on a single concern?
+- **Open/Closed Principle**: Open for extension, closed for modification (via props, children, hooks)
+- **Liskov Substitution Principle**: Variants/subtypes can replace components without breaking the UI
+- **Interface Segregation Principle**: Use multiple focused prop interfaces rather than one large, catch-all interface
+- **Dependency Inversion Principle**: Depend on abstractions (contexts, hooks, props), not concrete implementations
+
+## 4. TypeScript Rules
+- Explicitly type component props and state (use `interface` for props, `type` for unions)
+- Avoid `any`—use precise types or generics
+- Use `React.FC<Props>` or explicit function signatures
+- Use enums or union types for controlled values (not raw string literals)
+- Correctly type event handlers (e.g. `React.ChangeEvent<HTMLInputElement>`)
+- Type API responses, context values, Redux state, etc.
+
+## 5. Component Best Practices
+- Components must be small, focused, and reusable ("one responsibility per component")
+- Presentational ("dumb") components do not manage data or business logic—only receive props
+- Container ("smart") components manage data fetching, state, and connect to global state
+- Use TypeScript for all props, state, context—avoid any type
+- Prefer function components with hooks (avoid class components)
+- Split large components into smaller logical parts
+
+## 6. State Management & Data Flow
+- Avoid prop drilling (passing data through many component levels)
+- Use Context API for app-wide or section-wide state
+- Use Redux Toolkit, Zustand, Jotai, or Context for global state
+- For server data, prefer React Query/SWR/RTK Query for caching and minimizing network calls
+- Keep component state as local as possible; only use global state when needed across multiple features
+- Use custom hooks for reusable business/data logic
+
+## 7. Performance & Renders
+- Memoize components (React.memo) and functions (useCallback, useMemo) to reduce unnecessary renders
+- Use selectors/memoization when accessing global state
+- Avoid anonymous functions and objects in JSX (which cause re-renders)
+- Only trigger re-renders for components that actually need to update
+
+## 8. Reusable Components
+- Accept children, render functions, or dynamic configs
+- Keep API surface small—expose only necessary props
+- Avoid coupling to specific parent contexts
+
+## 9. Clean Code & Quality
+- Use consistent naming (camelCase for variables/functions, PascalCase for components/types)
+- Destructure props and objects for clarity
+- Use clear, meaningful variable and function names—avoid abbreviations
+- No logic or data processing inside JSX—move to hooks or helper functions
+- Each file/module should do one thing (single responsibility)
+- Use Prettier and ESLint for consistent code formatting and linting
+- Write JSDoc/TSDoc comments for complex functions or hooks
+
+## 10. Data Fetching & Side Effects
+- Handle side effects (API calls, timers) using hooks (useEffect, useQuery)
+- Show loading and error states for async data
+- Never mutate state directly—always use setState or immutability helpers
+- Handle unmounting/cancellation of async tasks to avoid memory leaks
+
+## 11. Error Handling
+- Handle async errors with `try/catch` and user-friendly feedback
+- Use error boundaries for critical UI areas
+- Show loading, error, and empty states for async data
+
+## 12. Styling
+- Use CSS Modules, `styled-components`, or `emotion` for scoped styles
+- Avoid global style leakage; use `classNames` utility for dynamic classes
+- Avoid inline styles for complex logic
+
+## 13. Project Structure & Organization
+- Organize by feature: co-locate components, hooks, styles, tests
+- Use barrel files (`index.ts`) to simplify imports
+- Clearly separate pages/routes, shared UI, and utilities
+
+## 14. Testing
+- **Unit tests**: Jest + React Testing Library for component logic and behavior
+- **Integration tests**: Cover multi-component interactions (forms, data flow)
+- **E2E tests**: Playwright or Cypress for critical user flows
+- Enforce coverage thresholds (e.g. ≥80%)
+
+## 15. Internationalization (i18n) & Localization (l10n)
+- Never hardcode UI text—use an i18n library (`react-intl`, `i18next`)
+- Handle pluralization and locale-specific formatting
+- Support RTL layouts if needed
+
+## 16. Security Best Practices
+- Sanitize user inputs to prevent XSS
+- Use HTTPS for all API calls
+- Automate dependency vulnerability scanning (`npm audit`, Snyk, Dependabot)
+
+## 17. Documentation & Onboarding
+- Maintain a Storybook or styleguide for UI components
+- Document API contracts: props, contexts, and external schemas
+- Provide architecture overviews or ADRs for key design decisions

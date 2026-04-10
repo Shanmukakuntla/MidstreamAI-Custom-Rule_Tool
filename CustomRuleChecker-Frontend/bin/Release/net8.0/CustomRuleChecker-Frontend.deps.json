@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CustomRuleChecker-Frontend/1.0.0": {
+        "runtime": {
+          "CustomRuleChecker-Frontend.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CustomRuleChecker-Frontend/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

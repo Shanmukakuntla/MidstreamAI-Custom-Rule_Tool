@@ -1,0 +1,29 @@
+Product projects
+---------------------------------------
+D:\M-Projects\Threshold_Optimizer\Domain\Domain.csproj
+D:\M-Projects\Threshold_Optimizer\Common\Common.csproj
+D:\M-Projects\Threshold_Optimizer\Data\Data.csproj
+D:\M-Projects\Threshold_Optimizer\Service\Services.csproj
+D:\M-Projects\Threshold_Optimizer\ThresholdOptimization\UI.csproj
+
+
+Test projects
+---------------------------------------
+D:\M-Projects\Threshold_Optimizer\ThresholdTests\ThresholdTests.csproj
+
+
+Invalid projects
+---------------------------------------
+{none}
+
+
+Skipped projects
+---------------------------------------
+{none}
+
+
+Excluded projects
+---------------------------------------
+{none}
+
+

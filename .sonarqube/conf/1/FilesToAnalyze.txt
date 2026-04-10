@@ -1,0 +1,4 @@
+﻿D:\M-Projects\Threshold_Optimizer\Common\Constants\CommonConstants.cs
+D:\M-Projects\Threshold_Optimizer\Common\Extensions\StringExtensions.cs
+D:\M-Projects\Threshold_Optimizer\Common\SecureCredentialManager.cs
+D:\M-Projects\Threshold_Optimizer\Common\Utilities\Guard.cs
